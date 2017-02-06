@@ -13,4 +13,29 @@ The development level is constantly documented, but we have not planned a comple
 
 ![](http://i.imgur.com/UllcvZD.png)
 
+  
+
+Requirements :
+
+KSP Version 1.2.1 or higher
+
+* Community Resource Pack
+
+* Interstellar Fuel Switch
+
+Recommended :
+
+* KerbalJointReinforcement
+* FShangarExtender
+* KerbalKonstructs
+
+Planned Features :
+
+* RSS compatibility
+
+* RealPlume
+
+ 
+
+
 
