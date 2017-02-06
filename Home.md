@@ -17,7 +17,7 @@ The development level is constantly documented, but we have not planned a comple
 
 Requirements :
 
-KSP Version 1.2.1 or higher
+KSP Version 1.2.x or higher
 
 * Community Resource Pack
 
